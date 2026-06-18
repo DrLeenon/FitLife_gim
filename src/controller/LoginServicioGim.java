@@ -91,7 +91,6 @@ public class LoginServicioGim {
 		return null;
 	}
 
-	// Método auxiliar para lanzar alertas visuales premium en JavaFX
 	private void mostrarAlerta(String titulo, String mensaje, AlertType tipo) {
 		Alert alerta = new Alert(tipo);
 		alerta.setTitle(titulo);
