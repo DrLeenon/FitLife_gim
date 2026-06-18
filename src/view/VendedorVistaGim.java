@@ -1,4 +1,4 @@
-package pktvistaGim;
+package view;
 
 import java.awt.EventQueue;
 
@@ -15,7 +15,7 @@ import java.awt.event.ActionListener;
 import java.awt.event.ActionEvent;
 import javax.swing.table.DefaultTableModel;
 
-import pktLoginServicioGim.VendedorServicioGim;
+import controller.VendedorServicioGim;
 
 public class VendedorVistaGim extends JFrame {
 

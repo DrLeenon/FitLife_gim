@@ -1,12 +1,12 @@
-package pktvistaGim;
+package view;
 
 import java.awt.EventQueue;
 import javax.swing.JFrame;
 import javax.swing.JPanel;
 import javax.swing.border.EmptyBorder;
 
-import pktLoginServicioGim.MiembroServicioGim;
-import pktLoginServicioGim.AdminServicioGim;
+import controller.MiembroServicioGim;
+import controller.AdminServicioGim;
 
 import java.awt.Color;
 import java.awt.BorderLayout;
@@ -21,7 +21,7 @@ import java.awt.event.ActionListener;
 import java.awt.event.ActionEvent;
 import javax.swing.JOptionPane;
 import javax.swing.JComboBox;
- class MiembroVistaGim extends JFrame {
+public class MiembroVistaGim extends JFrame {
 
 	private static final long serialVersionUID = 1L;
 	private JPanel contentPane;

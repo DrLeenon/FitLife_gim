@@ -1,4 +1,4 @@
-package pktCifradoGim;
+package model;
 
 
 import java.security.MessageDigest;

@@ -1,9 +1,9 @@
-package pktLoginServicioGim;
+package controller;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
-import conexionGim.ConexionGim;
+import model.ConexionGim;
 
 public class EntrenadorServicioGim {
 	

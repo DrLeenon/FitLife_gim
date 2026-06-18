@@ -1,4 +1,4 @@
-package pktvistaGim;
+package view;
 
 import javax.swing.JLabel;
 import javax.swing.JTextField;
@@ -10,7 +10,7 @@ import javax.swing.JFrame;
 import javax.swing.JPanel;
 import javax.swing.border.EmptyBorder;
 
-import pktLoginServicioGim.LoginServicioGim;
+import controller.LoginServicioGim;
 
 import java.awt.Graphics;
 import javax.swing.ImageIcon;
@@ -43,7 +43,7 @@ public class LoginVistaGim extends JFrame {
         setBounds(100, 100, 800, 500);
         setResizable(false);
         setLocationRelativeTo(null);
-        
+
         JPanel contentPane = new JPanel() {
             @Override
             protected void paintComponent(Graphics g) {
@@ -68,22 +68,22 @@ public class LoginVistaGim extends JFrame {
         panelLogin.setLayout(null);
         panelLogin.setBounds(250, 50, 300, 380);
         contentPane.add(panelLogin);
-        
+
         ImageIcon iconOriginal = new ImageIcon(LoginVistaGim.class.getResource("/Imagenes/LogoFitLife.png"));
         Image imagenEscalada = iconOriginal.getImage().getScaledInstance(200, 150, Image.SCALE_SMOOTH);
         JLabel lblLogo = new JLabel(new ImageIcon(imagenEscalada));
         lblLogo.setBounds(50, 10, 200, 150);
         panelLogin.add(lblLogo);
-        
+
         JLabel lblUsuario = new JLabel("USUARIO");
         lblUsuario.setForeground(new Color(255, 255, 255));
         lblUsuario.setBounds(30, 155, 80, 14);
         panelLogin.add(lblUsuario);
-        
+
         JTextField txtUsuario = new JTextField();
         txtUsuario.setBounds(30, 172, 240, 22);
         panelLogin.add(txtUsuario);
-        
+
         JLabel lblContraseña = new JLabel("CONTRASEÑA");
         lblContraseña.setForeground(new Color(255, 255, 255));
         lblContraseña.setBounds(30, 205, 100, 14);
@@ -92,18 +92,19 @@ public class LoginVistaGim extends JFrame {
         JPasswordField txtContraseña = new JPasswordField();
         txtContraseña.setBounds(30, 222, 240, 22);
         panelLogin.add(txtContraseña);
-        
-        
+
         JButton btnIniciar = new JButton("INICIAR SESIÓN");
         btnIniciar.setBounds(30, 280, 240, 30);
         panelLogin.add(btnIniciar);
-        
+
         btnIniciar.addActionListener(new ActionListener() {
             public void actionPerformed(ActionEvent e) {
                 String usuario = txtUsuario.getText();
                 String contrasena = new String(txtContraseña.getPassword());
-                String tipo = LoginServicioGim.verificarSesion(usuario, contrasena);
-                
+
+                LoginServicioGim servicio = new LoginServicioGim();
+                String tipo = servicio.verificarSesion(usuario, contrasena);
+
                 if (tipo == null) {
                     JOptionPane.showMessageDialog(null, "Usuario o contraseña incorrectos");
                 } else if (tipo.equals("admin")) {
@@ -118,8 +119,6 @@ public class LoginVistaGim extends JFrame {
                     EntrenadorVistaGim entrenadorVista = new EntrenadorVistaGim(usuario);
                     entrenadorVista.setVisible(true);
                     dispose();
-              
-                    
                 } else if (tipo.equals("vendedor")) {
                     VendedorVistaGim vendedorVista = new VendedorVistaGim(usuario);
                     vendedorVista.setVisible(true);

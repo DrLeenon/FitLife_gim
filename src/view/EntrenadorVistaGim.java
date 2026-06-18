@@ -1,4 +1,4 @@
-package pktvistaGim;
+package view;
 
 import java.awt.EventQueue;
 import java.awt.event.ActionEvent;
@@ -14,7 +14,7 @@ import javax.swing.JTable;
 import javax.swing.JScrollPane;
 import javax.swing.border.EmptyBorder;
 
-import pktLoginServicioGim.EntrenadorServicioGim;
+import controller.EntrenadorServicioGim;
 
 import java.awt.Color;
 import java.awt.BorderLayout;

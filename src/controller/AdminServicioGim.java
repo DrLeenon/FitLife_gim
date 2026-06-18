@@ -1,12 +1,12 @@
-package pktLoginServicioGim;
+package controller;
 
 import java.sql.Connection ;
 import java.sql.PreparedStatement ;
 import java.sql.ResultSet;
 import java.sql.Statement;
 
-import conexionGim.ConexionGim ;
-import pktCifradoGim.CifradoGim ;
+import model.ConexionGim;
+import model.CifradoGim;
 
 public class AdminServicioGim {
 	
