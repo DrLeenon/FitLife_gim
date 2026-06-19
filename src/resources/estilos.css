@@ -1,44 +1,25 @@
-/* Esto se aplicará a TODOS los inputs que tú decidas en tu app */
 .input-premium {
     -fx-background-color: transparent;
-    -fx-border-color: #0D0628; /* El color oscuro de tu panel */
-    -fx-border-width: 0 0 2 0;  /* Línea solo abajo */
-    -fx-text-fill: #0D0628;     /* Color de la letra */
+    -fx-border-color: #0D0628;
+    -fx-border-width: 0 0 2 0;
+    -fx-text-fill: #0D0628;
     -fx-font-size: 14px;
 }
 
-/* Efecto cuando el usuario hace clic para escribir (Focus) */
 .input-premium:focused {
-    -fx-border-color: #3f51b5; /* La línea cambia a azul brillante o morado */
+    -fx-border-color: #3f51b5;
 }
 
-
-.panel-oscuro-degradado {
-    /* Mantenemos tus esquinas redondeadas actuales */
-    -fx-background-radius: 30 0 0 30;
-
-    /* EL DEGRADADO MÁGICO (Inspirado en la referencia) */
-    /* Creamos un degradado diagonal que va de azul eléctrico a violeta suave */
-    /* rgba(26, 75, 230, 1) es el azul, rgba(168, 122, 237, 1) es el violeta */
-    -fx-background-color: linear-gradient(from 15% 0% to 100% 100%, rgba(26, 75, 230, 1) 0%, rgba(168, 122, 237, 1) 100%);
-
-    /* El degradado de la referencia tiene un toque de transparencia en el violeta final */
-    /* Para ese efecto "glass", ajustamos la transparencia final (el último 1 por 0.8 o 0.7) */
-    -fx-background-color: linear-gradient(from 15% 0% to 100% 100%, #1A4BE6 0%, #A87AEDCC 100%); /* #CC al final es transparencia */
-}
-
-/* Estilo para el botón negro redondo de Iniciar Sesión */
 .boton-login {
-    -fx-background-color: #171717; /* O el color que prefieras */
+    -fx-background-color: #171717;
     -fx-background-radius: 15;
     -fx-text-fill: white;
     -fx-cursor: hand;
 }
 .boton-login:hover {
-    -fx-background-color: #1A4BE6; /* Cambia a azul al pasar el mouse */
+    -fx-background-color: #1A4BE6;
 }
 
-/* Estilo para tu X de cerrar */
 .boton-cerrar {
     -fx-background-color: transparent;
     -fx-text-fill: #7E7C8C;
@@ -48,33 +29,28 @@
     -fx-cursor: hand;
 }
 .boton-cerrar:hover {
-    -fx-text-fill: #ea7777; /* Se pone rojo sutil al pasar el mouse */
+    -fx-text-fill: #ea7777;
 }
 
-/* Estilo general para el input tipo píldora */
 .input-pildora {
-    -fx-background-color: #F1F3F9;       /* Fondo gris muy claro y limpio */
-    -fx-background-radius: 25;           /* Bordes completamente redondeados */
+    -fx-background-color: #F1F3F9;
+    -fx-background-radius: 25;
     -fx-border-radius: 25;
-    -fx-border-color: transparent;       /* Sin borde tosco al inicio */
+    -fx-border-color: transparent;
     -fx-border-width: 1.5;
 
-    /* Espaciado interno: Arriba, Derecha, Abajo, Izquierda */
     -fx-padding: 10 18 10 18;
 
-    /* Tipografía Poppins */
     -fx-font-family: 'Poppins';
     -fx-font-size: 14px;
-    -fx-text-fill: #1E1B2C;              /* Color del texto oscuro/premium */
-    -fx-prompt-text-fill: #A0A5B5;       /* Color del texto de ayuda (placeholder) */
+    -fx-text-fill: #1E1B2C;
+    -fx-prompt-text-fill: #A0A5B5;
 }
 
-/* Efecto dinámico cuando el usuario hace clic para escribir (Focus) */
 .input-pildora:focused {
-    -fx-background-color: #FFFFFF;       /* El fondo se aclara a blanco puro */
-    -fx-border-color: #1A4BE6;           /* Aparece un borde sutil con tu azul eléctrico */
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #1A4BE6;
 
-    /* Sombra sutil difuminada (Efecto Glow/Glow Premium) */
     -fx-effect: dropshadow(three-pass-box, rgba(26, 75, 230, 0.15), 8, 0, 0, 0);
 }
 
@@ -93,16 +69,12 @@
     -fx-background-color: #FFFFFF;
     -fx-border-color: #1A4BE6;
 }
-/* Cambia el color de la flechita del combo */
 .combo-pildora .arrow-button .arrow {
     -fx-background-color: #7E7C8C;
 }
 
 /*TIPOGRAFIAS*/
 
-/* ==========================================================================
-   1. REGISTRO DE LA FAMILIA POPPINS (Carga de archivos locales)
-   ========================================================================== */
 @font-face {
     font-family: 'Poppins';
     src: url('fonts/Poppins-Light.ttf');
@@ -127,48 +99,40 @@
     font-weight: 700;
 }
 
-/* ==========================================================================
-   2. FORMATOS Y JERARQUÍAS VISUALES
-   ========================================================================== */
-
-/* Título Principal (Ej: "Create an account" o "Welcome Back") */
 .titulo-principal {
     -fx-font-family: 'Poppins';
     -fx-font-size: 35px;
-    -fx-font-weight: 700; /* Usa el Bold */
-    -fx-text-fill: #0D0628; /* El oscuro premium de tu paleta */
+    -fx-font-weight: 700;
+    -fx-text-fill: #0D0628;
 }
 
 .titulo-secundario {
     -fx-font-family: 'Poppins';
     -fx-font-size: 25px;
-    -fx-font-weight: 500; /* Usa el Bold */
-    -fx-text-fill: #0D0628; /* El oscuro premium de tu paleta */
+    -fx-font-weight: 500;
+    -fx-text-fill: #0D0628;
 }
 
 
-/* Subtítulo o Descripción corta (El texto gris de apoyo que va abajo del título) */
 .descripcion-sutil {
     -fx-font-family: 'Poppins';
     -fx-font-size: 13px;
-    -fx-font-weight: 300; /* Usa el Light para que se vea fino */
-    -fx-text-fill: #7E7C8C; /* Un gris neutro que no compite con el título */
-    -fx-wrap-text: true; /* Por si el texto es largo y debe saltar de línea */
+    -fx-font-weight: 300;
+    -fx-text-fill: #7E7C8C;
+    -fx-wrap-text: true;
 }
 
-/* Etiquetas encima de los inputs (Ej: "Your email", "Password") */
 .label-input {
     -fx-font-family: 'Poppins';
     -fx-font-size: 12px;
-    -fx-font-weight: 500; /* Usa el Medium para que guíe bien el ojo */
+    -fx-font-weight: 500;
     -fx-text-fill: #1E1A34;
 }
 
-/* Texto de los campos de entrada (Lo que escribe el usuario) */
 .input-premium {
     -fx-font-family: 'Poppins';
     -fx-font-size: 14px;
-    -fx-font-weight: 400; /* Usa el Regular */
+    -fx-font-weight: 400;
     -fx-text-fill: #0D0628;
     -fx-background-color: transparent;
     -fx-border-color: #0D0628;
@@ -176,29 +140,27 @@
     -fx-padding: 6 0 6 0;
 }
 .input-premium:focused {
-    -fx-border-color: #1A4BE6; /* Cambia al azul de tu degradado al dar clic */
+    -fx-border-color: #1A4BE6;
 }
 
-/* Texto dentro de los botones principales (Ej: "Get Started") */
 .texto-boton-principal {
     -fx-font-family: 'Poppins';
     -fx-font-size: 16px;
-    -fx-font-weight: 500; /* Medium para que mantenga cuerpo dentro del botón */
-    -fx-text-fill: #FFFFFF; /* Texto blanco */
+    -fx-font-weight: 500;
+    -fx-text-fill: #FFFFFF;
 
 }.texto-boton-principal-black {
     -fx-font-family: 'Poppins';
     -fx-font-size: 20px;
-    -fx-font-weight: 500; /* Medium para que mantenga cuerpo dentro del botón */
-    -fx-text-fill: #171717; /* Texto blanco */
+    -fx-font-weight: 500;
+    -fx-text-fill: #171717;
 }
 
-/* Enlaces secundarios o textos clickeables (Ej: "Forgot password?" o "Sign up") */
 .link-secundario {
     -fx-font-family: 'Poppins';
     -fx-font-size: 12px;
     -fx-font-weight: 500;
-    -fx-text-fill: #1A4BE6; /* El azul eléctrico */
-    -fx-cursor: hand; /* Convierte el mouse en manito al pasar por encima */
+    -fx-text-fill: #1A4BE6;
+    -fx-cursor: hand;
 }
 
